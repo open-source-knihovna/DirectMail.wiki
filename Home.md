@@ -14,4 +14,4 @@ Modul zohledňuje požadavky nařízení GDPR (platné od 25. května 2018), kdy
 # Rozcestník dokumentace
 * [Instalace](https://github.com/open-source-knihovna/DirectMail/wiki/Instalace)
 * [Nastavení](https://github.com/open-source-knihovna/DirectMail/wiki/Nastaven%C3%AD)
-* předvolby
+* [Předvolby](https://github.com/open-source-knihovna/DirectMail/wiki/P%C5%99edvolby)
