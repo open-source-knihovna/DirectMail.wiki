@@ -20,3 +20,6 @@ Alias /plugin/ "/var/lib/koha/kohadev/plugins/"
 * Načtěte aktuální konfiguraci webserveru příkazem `sudo service apache2 reload`
 
 Jakmile je nastavení připraveno, budete potřebovat změnit systémovou konfigurační hodnotu UseKohaPlugins v administraci Kohy. Na stránce Nástroje pak najdete odkaz Zásuvné moduly.
+
+Balíček ve formátu KPZ nahraje to do systému kliknutí na tlačítko Načíst plugin. Pokud vše proběhne správně, nový zásuvný modul se zobrazí v seznamu.
+![seznam modulů](https://www.koha.cz/images/direct_mailing/plugin_list.png)
