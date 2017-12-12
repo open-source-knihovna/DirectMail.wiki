@@ -23,3 +23,5 @@ Jakmile je nastavení připraveno, budete potřebovat změnit systémovou konfig
 
 Balíček ve formátu KPZ nahraje to do systému kliknutí na tlačítko Načíst plugin. Pokud vše proběhne správně, nový zásuvný modul se zobrazí v seznamu.
 ![seznam modulů](https://www.koha.cz/images/direct_mailing/plugin_list.png)
+
+Zpět [na rozcestník](https://github.com/open-source-knihovna/DirectMail/wiki)
