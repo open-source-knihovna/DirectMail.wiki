@@ -6,3 +6,5 @@ Jakmile vyberete parametry čtenářů pro hledání kandidátů na oslovení, m
 ![předvolby](https://www.koha.cz/images/direct_mailing/direct_borrower_profil.png)
 
 Set vhodně pojmenujte a můžete doplnit i krátký popis, např. k jakým druhům odepisování je vhodný.
+
+Zpět [na rozcestník](https://github.com/open-source-knihovna/DirectMail/wiki)
