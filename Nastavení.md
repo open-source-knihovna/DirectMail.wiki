@@ -10,3 +10,5 @@ Podoba pole pro souhlas v detailu čtenáře
 
 V záložce Nastavení vyberete způsob, jakmým je řešen souhlas čtenáře s přímým oslovením.
 ![Nastavení](https://www.koha.cz/images/direct_mailing/direct_nastaveni.png)
+
+Zpět [na rozcestník](https://github.com/open-source-knihovna/DirectMail/wiki)
