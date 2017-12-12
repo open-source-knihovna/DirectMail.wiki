@@ -12,6 +12,6 @@ Pro skutečně snadnou práci lze nastavení vyhledávacích parametrů uložit,
 Modul zohledňuje požadavky nařízení GDPR (platné od 25. května 2018), kdy cílené zprávy lze zasílet pouze uživatelům, kteří k tomu dají souhlas a kdykoli jej mohou odvolat.
 
 # Rozcestník dokumentace
-* instalace
+* [Instalace](https://github.com/open-source-knihovna/DirectMail/wiki/Instalace)
 * nastavení
 * předvolby
