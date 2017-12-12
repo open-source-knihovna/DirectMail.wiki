@@ -1,4 +1,4 @@
-## Zprovoznění Zásuvných modulů
+## Zprovoznění zásuvných modulů
 
 Institut zásuvných modulů umožňuje rozšiřovat vlastnosti knihovního systému Koha dle specifických požadavků konkrétní knihovny. Zásuvný modul se instaluje prostřednictvím balíčku KPZ (Koha Plugin Zip), který obsahuje všechny potřebné soubory pro správné fungování modulu.
 
