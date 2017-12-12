@@ -14,3 +14,4 @@ Modul zohledňuje požadavky nařízení GDPR (platné od 25. května 2018), kdy
 # Rozcestník dokumentace
 * instalace
 * nastavení
+* předvolby
