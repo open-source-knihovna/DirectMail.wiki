@@ -53,7 +53,7 @@ V polích Žánr / forma díla a Autor funguje doplňování z databáze odpoví
 
 ![Automatické doplnění](https://www.koha.cz/images/direct_mailing/direct_autor_autocomplete.gif)
 
-_Výsledkem všech fitrů bude informace o tom, kolik uživatelů vyhovělo zadaným podmínkám, nikoli jejich seznam. Pokud se rozhodnete odeslat vybrané skupině e-maily, uloží se informace o tom do záznamů o komunikaci u každého z uživatelů._
+_Výsledkem všech fitrů bude informace o tom, kolik uživatelů vyhovělo zadaným podmínkám, nikoli jejich seznam. Pokud se rozhodnete odeslat vybrané skupině e-maily, uloží se informace odpovídající záznamů do historie komunikace u každého z uživatelů._
 
 ![Výsledky](https://www.koha.cz/images/direct_mailing/direct_result.png)
 
