@@ -10,6 +10,8 @@ V této sekci můžete vybírat parametry čtenáře jako jsou:
 
 Pokud chcete nějaký parametr použít, nezapomeňte zaškrtnout políčko Použít a vyplňte požadované hodnoty nebo vyberte ze seznamu odpovídající položky.
 
+![Výběr sekce](https://www.koha.cz/images/direct_mailing/direct_select.gif)
+
 ![Údaje o čtenářích](https://www.koha.cz/images/direct_mailing/direct_borrower_profile.png)
 
 Za použití kláves CTRL a Shift můžete vybrat více vhodných oddělení
