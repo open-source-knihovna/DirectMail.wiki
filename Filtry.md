@@ -28,7 +28,7 @@ Zde zadáváte informace o:
 
 **Rezervace**
 
-Zde můžete zadat počet rezervací, které uživatel požadovat v daném období.
+Zde můžete zadat počet rezervací, které uživatel požadoval v daném období.
 
 ![Rezervace](https://www.koha.cz/images/direct_mailing/direct_borrower_beh_rez.png)
 
