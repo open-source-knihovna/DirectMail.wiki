@@ -17,6 +17,7 @@ Za použití kláves CTRL a Shift můžete vybrat více vhodných oddělení
 
 ### Chování čtenářů
 **Výpůjčky**
+
 Zde zadáváte informace o:
 * počet uskutečněných výpůjček v období
 * četnost využití biblioboxu v období
@@ -26,11 +27,13 @@ Zde zadáváte informace o:
 ![Výpůjčky]( https://www.koha.cz/images/direct_mailing/direct_borrower_beh_vyp.png)
 
 **Rezervace**
+
 Zde můžete zadat počet rezervací, které uživatel požadovat v daném období.
 
 ![Rezervace](https://www.koha.cz/images/direct_mailing/direct_borrower_beh_rez.png)
 
 **Platby**
+
 V této sekci zadáváte parametry vztahující se k platebním operacím, konkrétně:
 * četnost pokut v období
 * využití placené služby v období
@@ -38,6 +41,7 @@ V této sekci zadáváte parametry vztahující se k platebním operacím, konkr
 ![Platby](https://www.koha.cz/images/direct_mailing/direct_borrower_beh_platby.png)
 
 **Zájmy čtenářů**
+
 V této sekci můžete vypnit informace týkající se:
 * typu/ů dokumentů
 * žánrů/forem díla
