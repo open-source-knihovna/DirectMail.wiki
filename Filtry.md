@@ -1,14 +1,14 @@
 ### Údaje o čtenářích
 **Profil čtenáře**
 
-V této sekci můžete vybírát parametry čtenáře jako jsou:
+V této sekci můžete vybírat parametry čtenáře jako jsou:
 * pohlaví
 * rozmezí věku
 * domovská knihovna (oddělení)
 * doba od poslední návštěvy (vrácení, výpůjčka, rezervace, platba)
 * doba uplynulá od poslední registrace či její prodloužení
 
-Pokud chcte nějaký parametr použít nezapomeňte zaškrtnout políčko Použít a vyplňte požadované hodnoty nebo vyberte ze seznamu odpovídající položky.
+Pokud chcete nějaký parametr použít, nezapomeňte zaškrtnout políčko Použít a vyplňte požadované hodnoty nebo vyberte ze seznamu odpovídající položky.
 
 ![Údaje o čtenářích](https://www.koha.cz/images/direct_mailing/direct_borrower_profile.png)
 
