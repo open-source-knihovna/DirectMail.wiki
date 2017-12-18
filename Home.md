@@ -16,4 +16,4 @@ Modul zohledňuje požadavky nařízení GDPR (platné od 25. května 2018), kdy
 * [Nastavení](https://github.com/open-source-knihovna/DirectMail/wiki/Nastaven%C3%AD)
 * [Filtry](https://github.com/open-source-knihovna/DirectMail/wiki/Filtry)
 * [Předvolby](https://github.com/open-source-knihovna/DirectMail/wiki/P%C5%99edvolby)
-* [Zavedeni nového rozšířeného parametru čtenáře](Zavedeni nového rozšířeného parametru čtenáře)
+* [Zavedeni nového rozšířeného parametru čtenáře](https://github.com/open-source-knihovna/DirectMail/wiki/Zaveden%C3%AD-nov%C3%A9ho-roz%C5%A1%C3%AD%C5%99en%C3%A9-parametru-%C4%8Dten%C3%A1%C5%99e)
