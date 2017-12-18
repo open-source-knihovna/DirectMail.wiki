@@ -32,16 +32,22 @@ Zde můžete zadat počet rezervací, které uživatel požadovat v daném obdob
 
 **Platby**
 V této sekci zadáváte parametry vztahující se k platebním operacím, konkrétně:
-* četnost pokut za období
-* využití placené služby za období
+* četnost pokut v období
+* využití placené služby v období
 
 ![Platby](https://www.koha.cz/images/direct_mailing/direct_borrower_beh_platby.png)
 
 **Zájmy čtenářů**
+V této sekci můžete vypnit informace týkající se:
+* typu/ů dokumentů
+* žánrů/forem díla
+* autora
 
 ![Zájmy](https://www.koha.cz/images/direct_mailing/direct_borrower_beh_zaj.png)
 
 V polích Žánr / forma díla a Autor funguje doplňování z databáze odpovídajících autoritních záznamů. Stačí tedy zadat pouze část textu a modul nabídne odpovídající volby.
 
 ![Automatické doplnění](https://www.koha.cz/images/direct_mailing/direct_autor_autocomplete.gif)
+
+_Výsledkem všech fitrů bude informace o tom, kolik uživatelů vyhovělo zadaným podmínkám, nikoli jejich seznam. Pokud se rozhodnete odeslat vybrané skupině e-maily, uloží se informace o tom do záznamů o komunikaci u každého z uživatelů._
 
