@@ -21,6 +21,8 @@ Alias /plugin/ "/var/lib/koha/kohadev/plugins/"
 
 Jakmile je nastavení připraveno, budete potřebovat změnit systémovou konfigurační hodnotu UseKohaPlugins v administraci Kohy. Na stránce Nástroje pak najdete odkaz Zásuvné moduly.
 
+* Restartovat služby Kohy příkazem `sudo service koha-common restart`
+
 Balíček ve formátu KPZ nahraje to do systému kliknutí na tlačítko Načíst plugin. Pokud vše proběhne správně, nový zásuvný modul se zobrazí v seznamu.
 ![seznam modulů](https://www.koha.cz/images/direct_mailing/plugin_list.png)
 
